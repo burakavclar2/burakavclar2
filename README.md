@@ -12,7 +12,7 @@ knowledge_base: [
 ```
 #
 
-- 🌱 As of my blog is available at [https://medium.com/@burakavcilarr](https://medium.com/@burakavcilarr)
+- 🌱 As of my blog is available at [https://medium.com/@ursulaburak](https://medium.com/@ursulaburak)
 
 
 
